@@ -83,6 +83,7 @@ A curated list of awesome AI countermeasures — tools, models, datasets and res
 * [DeepFake-o-Meter](https://zinc.cse.buffalo.edu/ubmdfl/deep-o-meter/home) - Free, open academic platform from the University at Buffalo Media Forensics Lab that runs uploaded images, video and audio through many third-party deepfake detection algorithms.
 * [isthisaigenerated.app](https://isthisaigenerated.app/site/) - Free, no-account checker for warning signals in images, text, documents and sampled video, with published limitations and downloadable reports.
 * [TrueMedia.org](https://www.truemedia.org/) - Non-partisan deepfake detector for images, audio and video; the original service shut down in January 2025, open-sourced its [models](https://github.com/truemediaorg/ml-models), and has been revived at Georgetown University (closed beta).
+* [deepfake-detection-starter](https://github.com/modulate-ai/deepfake-detection-starter) - Open-source (MIT) Next.js starter that screens uploaded audio for AI-generated voices through the Velma Synthetic Voice Detection API, with a one-click Vercel deploy.
 
 ## Watermarking and content provenance
 
